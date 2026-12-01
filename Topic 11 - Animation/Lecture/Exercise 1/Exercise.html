@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+
+<head>
+	<meta charset="utf-8">
+	<script src="suica.js"></script>
+</head>
+
+<body>
+	<suica fullWindow onTime="loop">
+		<orbit>
+		<cube id="a">
+	</suica>
+	
+	<script>
+		function loop(t, dT) {
+			a.color = hsl(180*t, 100, 50);
+		}
+	</script>
+</body>
